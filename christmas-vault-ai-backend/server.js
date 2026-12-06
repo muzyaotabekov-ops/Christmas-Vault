@@ -7,6 +7,9 @@ import OpenAI from "openai";
 const app = express();
 
 app.use(helmet());
+
+app.set("trust proxy", 1);
+
 app.use(express.json({ limit: "20kb" }));
 
 app.use(rateLimit({
