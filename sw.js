@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'christmas-vault-shell-v1';
+const CACHE_NAME = 'christmas-vault-shell-v2';
 const APP_SHELL = [
   './',
   './index.html',
