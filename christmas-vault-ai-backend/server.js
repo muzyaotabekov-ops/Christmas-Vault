@@ -19,7 +19,7 @@ app.use(rateLimit({
 const PORT = process.env.PORT || 3000;
 const API_KEY = process.env.OPENAI_API_KEY;
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN;
-const MODEL = process.env.OPENAI_MODEL || "gpt-6-luna";
+const MODEL = process.env.OPENAI_MODEL || " "gpt-4.1-mini"";
 
 if (!API_KEY) {
   console.warn("OPENAI_API_KEY is missing. Add it as a server secret.");
